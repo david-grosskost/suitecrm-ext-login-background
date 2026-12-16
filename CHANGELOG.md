@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/david-grosskost/suitecrm-ext-login-background/compare/v0.2.0...v0.2.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update suitecrm-devkit to 0.39 ([#15](https://github.com/david-grosskost/suitecrm-ext-login-background/issues/15)) ([3b2dfed](https://github.com/david-grosskost/suitecrm-ext-login-background/commit/3b2dfed89a91f4e27d98c91caee9d0b2df95e334))
+
 ## [0.2.0](https://github.com/david-grosskost/suitecrm-ext-login-background/compare/v0.1.0...v0.2.0) (2026-11-14)
 
 
